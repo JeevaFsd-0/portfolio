@@ -1,0 +1,33 @@
+a {
+    text-decoration: none;
+    color: white;   
+}
+
+:root {
+  --bg-color: white;
+  --text-color: black;
+  --header-bg: white;
+  --button-bg: black;
+  --button-text: white;
+}
+
+body.dark-theme {
+  --bg-color: black;
+  --text-color: white;
+  --header-bg: black;
+  --button-bg: white;
+  --button-text: black;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  margin: 0;
+  transition: background 0.3s, color 0.3s;
+  overflow-x: hidden;
+}
+
+.main-content {
+  text-align: center;
+  padding: 2rem;
+}

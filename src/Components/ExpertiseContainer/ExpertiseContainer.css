@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+.expertisecontainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.expertisecontainer__text {
+  color: var(--text-color);
+  width: 60%;
+  text-align: left;
+  max-width: 500px;
+  margin-bottom: 20px;
+}
+
+.expertisecontainer__text > h2 {
+  text-align: center;
+  font-size: 30px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.expertisecontainer__image {
+  width: 40%;
+  text-align: center;
+  margin-right: 100px;
+}
+
+.expertisecontainer__image > img {
+  width: 100%;
+  border-radius: 3px;
+  object-fit: contain;
+}
+
+.expertisecontainer__skillset > h5 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 500;
+  padding-bottom: 10px;
+  padding-top: 30px;
+}
+
+.expertisecontainer__slider > .MuiLinearProgress-colorPrimary {
+  background-color: rgb(88, 88, 88);
+}
+
+.expertisecontainer__slider1 > span > .MuiLinearProgress-barColorPrimary {
+  background-color: rgb(0, 238, 255);
+}
+
+.expertisecontainer__slider2 > span > .MuiLinearProgress-barColorPrimary {
+  background-color: rgb(32, 196, 56);
+}
+
+.expertisecontainer__slider3 > span > .MuiLinearProgress-barColorPrimary {
+  background-color: rgb(255, 251, 0);
+}
+
+.expertisecontainer__slider4 > span > .MuiLinearProgress-barColorPrimary {
+  background-color: rgb(0, 84, 253);
+}
+
+.expertisecontainer__slider5 > span > .MuiLinearProgress-barColorPrimary {
+  background-color: rgb(255, 140, 0);
+}
+
+.expertisecontainer__slider6 > span > .MuiLinearProgress-barColorPrimary {
+  background-color: rgb(183, 0, 255);
+}
+
+.expertisecontainer__slider7 > span > .MuiLinearProgress-barColorPrimary {
+  background-color: rgb(0, 255, 140);
+}
+
+@media screen and (max-width: 768px) {
+  .expertisecontainer {
+    height: 100%;
+    padding-top: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column-reverse;
+  }
+
+  .expertisecontainer__image > img {
+    width: 180%;
+    padding-top: 20px;
+  }
+
+  .expertisecontainer__text > h2 {
+    font-size: 25px !important;
+  }
+}

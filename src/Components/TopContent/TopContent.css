@@ -1,0 +1,109 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+.topcontent {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.topcontent__container {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.topcontent__container > p {
+  letter-spacing: 1px;
+  font-family: "Montserrat", sans-serif;
+  text-align: left;
+  padding-left: 3px;
+  padding-top: 20px;
+  margin-bottom: 30px;
+  font-weight: 400;
+}
+
+.topcontent__container > a > button {
+  text-align: left;
+  margin-left: 5px;
+  border: none;
+  border-radius: 2px;
+  outline: none;
+}
+
+.topcontent__container > h1 {
+  font-size: 50px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.topcontent__downloadButton {
+  color: var(--text-color);
+  background-color: #f64c08;
+  font-size: 14px;
+  padding: 10px 30px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  cursor: pointer;
+  margin-right: 50px;
+  border: 1px solid #f64c08;
+}
+
+.topcontent__workButton {
+  color: var(--button-text);
+  border: 1px solid white;
+  background-color: var(--button-bg);
+  font-size: 14px;
+  padding: 10px 45px;
+  font-family: "Montserrat", sans-serif;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.topcontent__downloadButton:hover {
+  color: #f64c08;
+  background-color: var(--bg-color);
+  font-weight: 600;
+  border: 2px solid var(--text-color);
+}
+
+.topcontent__workButton:hover {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  font-weight: 600;
+  border: 2px solid #f64c08;
+}
+
+@media screen and (max-width: 768px) {
+  .topcontent__container {
+    padding: 30px 0;
+    bottom: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .topcontent__downloadButton {
+    font-size: 10px;
+    padding: 10px 15px;
+  }
+
+  .topcontent__workButton {
+    font-size: 10px;
+    padding: 10px 25px;
+  }
+
+  .topcontent__container > h1 {
+    font-size: 25px;
+  }
+
+  .topcontent__container > p {
+    font-size: 10px;
+  }
+
+}

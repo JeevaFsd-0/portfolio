@@ -1,0 +1,145 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+.contact {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-family: "Montserrat", sans-serif;
+  padding-bottom: 0;
+}
+
+.contact > h1 {
+  margin-bottom: 20px;
+}
+
+.contact__container {
+  border: 1px solid var(--text-color);
+  border-radius: 8px;
+  width: 600px;
+  height: 200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  margin-top: 20px;
+}
+
+.contact__container > p {
+  font-size: 20px;
+  text-align: left;
+  padding-bottom: 30px;
+}
+
+.contact__container > p > a {
+  color: #f64c08;
+}
+
+.contact__icons {
+  display: flex;
+  width: 60%;
+  height: 200px;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.contact__icons > .linkedin > button > .MuiSvgIcon-root {
+  background-color: var(--bg-color);
+  color: #0077b5;
+  font-size: 40px;
+  border-radius: 8px;
+}
+
+.contact__icons > .facebook > button > .MuiSvgIcon-root {
+  color: #1877f2;
+  background-color: var(--bg-color);
+  font-size: 40px;
+  border-radius: 8px;
+}
+
+.contact__icons > .github > button > .MuiSvgIcon-root {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  font-size: 40px;
+  border-radius: 8px;
+}
+
+.contact__icons > .phone > button > .MuiSvgIcon-root {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  font-size: 40px;
+  border-radius: 8px;
+}
+
+.contact__icons > .whatsapp > button > .MuiSvgIcon-root {
+  color: #08cb00;
+  background-color: var(--bg-color);
+  font-size: 40px;
+  border-radius: 8px;
+}
+
+.contact__container > p > .email > button > .MuiSvgIcon-root {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  font-size: 30px;
+  border-radius: 8px;
+}
+
+.contact__container > p > .location > button > .MuiSvgIcon-root {
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  font-size: 30px;
+  border-radius: 8px;
+}
+
+@media screen and (max-width: 768px) {
+  .contact {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin-top: -100px !important;
+  }
+
+  .contact > h1 {
+    font-size: 25px;
+  }
+
+  .contact__container {
+    padding: 20px 15px 0px;
+    margin-top: 50px;
+    width: 70%;
+    border-radius: 8px;
+  }
+
+  .contact__icons {
+    display: flex;
+    justify-content: center;
+    width: 50%;
+  }
+
+  .contact__container > p > .email > button > .MuiSvgIcon-root {
+    font-size: 20px !important;
+  }
+
+  .contact__container > p > .location > button > .MuiSvgIcon-root {
+    font-size: 20px !important;
+  }
+
+  .contact__container > p {
+    font-size: 13px !important;
+    text-align: left;
+    padding: 0;
+  }
+
+  .contact__icons > .whatsapp,
+  .github,
+  .facebook,
+  .linkedin,
+  .call,
+  button > .MuiSvgIcon-root {
+    font-size: 25px !important;
+  }
+}
